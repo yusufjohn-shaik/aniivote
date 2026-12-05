@@ -1,0 +1,13 @@
+.naruto {
+    color: orange;
+    width: 250px;
+    background-color: orange;
+    border: 2px solid black;
+    padding :2px;
+    margin: 20px; /* Adds space outside the box */
+    border-radius: 10px; /* Rounds the corners of the box */
+}
+
+.naruto img {
+    display: block;
+}
